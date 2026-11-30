@@ -31,13 +31,13 @@ def classify_roles(x, df):
     #print (role)
     if role in needs_conditions:
         data = {
-            "mentor": [-1],
-            "mentee": [""]
+            "mentor": [""],
+            "mentee": [-1]
         }
     elif role in offers_conditions:
         data = {
-            "mentor": [""],
-            "mentee": [-1]
+            "mentor": [-1],
+            "mentee": [""]
         }
     elif role in both_conditions:
          data = {
